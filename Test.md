@@ -108,6 +108,31 @@ public class TargetClass {
 }
 ```
 
+## @BeanUnwrap
+
+During the process of mapping it may be desirable to flatten structures. In this case, a field can be annotated with @BeanUnwrap. When the Beanmapper encounters this annotation, it will treat all the fields within that class as they were on the same level as the class they are in now. @BeanUnwrap effectively flattens layers this way.
+
+```java
+public class SourceParent {
+   public String parentName;
+   @BeanUnwrap
+   public SourceChild child;
+}
+```
+
+```java
+public class SourceChild {
+   public String childName;
+}
+```
+
+```java
+public class TargetParent {
+   public String parentName;
+   public String childName;
+}
+```
+ 
 ## What's more?
 
 The library can help you with the following situations:
