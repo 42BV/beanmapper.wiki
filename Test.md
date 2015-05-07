@@ -52,6 +52,12 @@ source.date = LocalDate.of(2015, 4, 1));
 TargetClass target = beanMapper.map(source, TargetClass.class);
 ```
 
+* @BeanProperty | Referencing properties
+
+## [@BeanProperty | Referencing properties](#referencing-properties)
+
+Beanmapper can be instructed to look for properties with different names.
+
 ## What's more?
 
 The library can help you with the following situations:
@@ -67,7 +73,3 @@ The library can help you with the following situations:
 
 Beanmapper is *not* a library for deep-copying classes. Whenever Beanmapper can get away with a shallow
 copy, it will do so. Deep-copying is reserved for dissimilar classes.
-
-## Want to know more?
-
-Find the rest of the documentation on [beanmapper.io](http://beanmapper.io).
