@@ -52,7 +52,7 @@ source.date = LocalDate.of(2015, 4, 1));
 TargetClass target = beanMapper.map(source, TargetClass.class);
 ```
 
-* [@BeanProperty | Referencing properties](#@beanproperty)
+* [@BeanProperty | Referencing properties](#user-content-beanproperty)
 
 ## @BeanProperty
 
