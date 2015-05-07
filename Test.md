@@ -53,6 +53,7 @@ TargetClass target = beanMapper.map(source, TargetClass.class);
 ```
 
 * [@BeanProperty | Referencing properties](#user-content-beanproperty)
+* [@BeanIgnore | Explicitly not mapping fields](#user-content-beanignore)
 
 ## @BeanProperty
 
@@ -68,6 +69,24 @@ public class SourceClass {
 public class TargetClass {
    @BeanProperty(name="name")
    public String otherName;
+}
+```
+
+## @BeanIgnore
+
+Sometimes it is useful not to map a field, for example when you wish to perform your own operations on it instead of relying on the Beanmapper. In this case a field on either side could be annotated with the @BeanIgnore property to instruct the Beanmapper to skip the field.
+
+```java
+public class SourceClass {
+   public String name;
+   public String surname;
+}
+```
+
+```java
+public class TargetClass {
+   @BeanIgnore
+   public String name;
 }
 ```
 
