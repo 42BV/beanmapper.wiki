@@ -52,9 +52,9 @@ source.date = LocalDate.of(2015, 4, 1));
 TargetClass target = beanMapper.map(source, TargetClass.class);
 ```
 
-* @BeanProperty | Referencing properties
+* [@BeanProperty | Referencing properties](#@beanproperty)
 
-## [@BeanProperty | Referencing properties](#referencing-properties)
+## @BeanProperty
 
 Beanmapper can be instructed to look for properties with different names.
 
