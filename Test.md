@@ -54,6 +54,7 @@ TargetClass target = beanMapper.map(source, TargetClass.class);
 
 * [@BeanProperty | Referencing properties](#user-content-beanproperty)
 * [@BeanIgnore | Explicitly not mapping fields](#user-content-beanignore)
+* [@BeanDefault | Default values when the source value is null](#user-content-beandefault)
 
 ## @BeanProperty
 
@@ -80,6 +81,23 @@ Sometimes it is useful not to map a field, for example when you wish to perform 
 public class SourceClass {
    public String name;
    public String surname;
+}
+```
+
+```java
+public class TargetClass {
+   @BeanIgnore
+   public String name;
+}
+```
+
+## @BeanDefault
+
+It is possible to control the value of the target field when the source field is null. In this case you declare a @BeanDefault annotation on either source or target side. 
+
+```java
+public class SourceClass {
+   public String name;
 }
 ```
 
