@@ -56,7 +56,20 @@ TargetClass target = beanMapper.map(source, TargetClass.class);
 
 ## @BeanProperty
 
-Beanmapper can be instructed to look for properties with different names.
+Beanmapper can be instructed to look for properties with different names. Either property can be annotated with the @BeanProperty annotation. Within the annotation the name value references the other property. 
+
+```java
+public class SourceClass {
+   public String name;
+}
+```
+
+```java
+public class TargetClass {
+   @BeanProperty(name="name")
+   public String otherName;
+}
+```
 
 ## What's more?
 
